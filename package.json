@@ -19,7 +19,7 @@
     "cross-env": "^10.1.0",
     "earcut": "^3.0.2",
     "forma-elements": "^2.4.0",
-    "forma-embedded-view-sdk": "0.88.0",
+    "forma-embedded-view-sdk": "0.96.0",
     "postcss": "^8.5.23",
     "postcss-nesting": "^13.0.2",
     "preact": "^10.27.3",
