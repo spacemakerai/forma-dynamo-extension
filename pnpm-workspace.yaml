@@ -16,3 +16,6 @@ overrides:
   "brace-expansion@>=2.0.0 <2.1.7": ">=2.1.7 <3"
   "brace-expansion@<1.1.21": ">=1.1.21 <2"
   "css-select@5.2.2>css-what": ">=8.1.0 <9"
+minimumReleaseAgeExclude:
+  # Renovate security update: vite@7.3.8
+  - vite@7.3.8
