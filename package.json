@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
-    "@preact/preset-vite": "^2.10.2",
+    "@preact/preset-vite": "^2.10.4",
     "@types/file-saver": "^2.0.7",
     "@types/node": "^24.10.1",
     "eslint": "^9.39.1",
@@ -41,7 +41,7 @@
     "prettier-plugin-organize-imports": "^4.3.0",
     "typescript": "^5.9.3",
     "typescript-eslint": "8.72.2",
-    "vite": "^7.3.7"
+    "vite": "^8.3.7"
   },
   "prettier": {
     "plugins": [
