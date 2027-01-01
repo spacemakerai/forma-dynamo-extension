@@ -50,5 +50,5 @@
     "trailingComma": "all",
     "printWidth": 100
   },
-  "packageManager": "pnpm@12.16.1"
+  "packageManager": "pnpm@12.31.0"
 }
